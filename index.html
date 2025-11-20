@@ -1,0 +1,250 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;You're Invited! | Shivasagar &amp; Swati&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Load Tailwind CSS --&gt;&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Custom styles for elegance and font application */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #fcfcfc; /* Light cream background */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.playfair {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Playfair Display', serif;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Custom scrollbar for a cleaner look */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #b8860b; /* Darker Gold */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-track {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f7f7f7;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Animation for floating emojis */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes float {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { transform: translateY(0px); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>50% { transform: translateY(-10px); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { transform: translateY(0px); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.float-animation {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: float 3s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.float-animation-delay {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: float 3s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation-delay: 0.5s; /* Slightly delay one to make it feel more organic */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="min-h-screen flex flex-col items-center justify-start text-gray-800 p-4 md:p-8"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Firebase SDK Imports (Mandatory Boilerplate) --&gt;&lt;script type="module"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>import { getFirestore, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Global variables provided by the environment</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let db, auth;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (firebaseConfig) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const app = initializeApp(firebaseConfig);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>db = getFirestore(app);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>auth = getAuth(app);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>setLogLevel('Debug');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Authentication setup</p>
+<p class="p1"><span class="Apple-converted-space">                </span>async function authenticateUser() {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>if (initialAuthToken) {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>await signInWithCustomToken(auth, initialAuthToken);</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>await signInAnonymously(auth);</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const userId = auth.currentUser?.uid || crypto.randomUUID();</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>console.log("Firebase initialized. User ID:", userId);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>} catch (error) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>console.error("Firebase Auth error:", error.message);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>authenticateUser();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>} catch (error) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>console.error("Firebase initialization failed:", error.message);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>console.warn("Firebase configuration not found. Running in standalone mode.");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Main Invitation Card Container --&gt;&lt;div id="invitation-card" class="w-full max-w-2xl bg-white shadow-2xl rounded-2xl overflow-hidden mt-4 mb-8 md:mt-10 md:mb-12 border border-gray-100"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Header / Banner Area --&gt;&lt;div class="h-48 bg-cover bg-center flex items-end p-6" style="background-image: url('https://placehold.co/800x300/f5f5dc/8b4513?text=Shivasagar+%26+Swati+Wedding');"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">             </span>&lt;!-- Placeholder Image: Replace with an actual beautiful photo or graphic --&gt;&lt;h1 class="playfair text-4xl md:text-5xl font-bold text-white tracking-wider drop-shadow-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>We're Getting Married!</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Invitation Details Section --&gt;&lt;div class="p-6 md:p-8 space-y-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;header class="text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Groom (Shivasagar) then Bride (Swati) Emojis with animation --&gt;&lt;div class="flex justify-center items-center space-x-4 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Groom Emoji (Shivasagar) --&gt;&lt;div class="flex items-center justify-center w-24 h-24 rounded-full border-4 border-amber-300 shadow-md bg-white transform hover:scale-110 transition-transform duration-300 float-animation"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-6xl" role="img" aria-label="Groom Emoji"&gt;🤵‍♂️&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="playfair text-4xl text-amber-700 font-bold"&gt;&amp;hearts;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Bride Emoji (Swati) --&gt;&lt;div class="flex items-center justify-center w-24 h-24 rounded-full border-4 border-amber-300 shadow-md bg-white transform hover:scale-110 transition-transform duration-300 float-animation-delay"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-6xl" role="img" aria-label="Bride Emoji"&gt;👰‍♀️&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="playfair text-3xl md:text-4xl font-light text-amber-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Shivasagar &amp; Swati</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl mt-2 text-gray-600"&gt;Request the pleasure of your company&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Key Event Details --&gt;&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="p-4 bg-amber-50 rounded-xl border border-amber-100 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs uppercase tracking-widest text-amber-600"&gt;Date &amp; Time&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="playfair text-2xl font-bold mt-1"&gt;Saturday, June 14, 2025&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-lg text-gray-600"&gt;5:00 PM onwards&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="p-4 bg-amber-50 rounded-xl border border-amber-100 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs uppercase tracking-widest text-amber-600"&gt;Venue&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="playfair text-2xl font-bold mt-1"&gt;The Grand Ballroom&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-lg text-gray-600"&gt;123 Ceremony Lane, City, State&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Personalized Message --&gt;&lt;section class="bg-gray-50 p-6 rounded-xl border border-gray-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-2xl font-semibold mb-3 text-amber-700"&gt;A Personal Note&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-700 leading-relaxed italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>"From the moment we met, we knew our lives were meant to intertwine. We are so excited to celebrate the start of our journey with all the people who have supported us. Your presence is the only gift we truly need, and we can't wait to share this magical day with you!"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Donation Request &amp; Payment Section --&gt;&lt;div class="bg-amber-50 p-6 md:p-8 space-y-6 border-t border-amber-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="playfair text-2xl font-bold text-center text-amber-800"&gt;Your Generosity, Our Cause&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-center text-gray-700 leading-relaxed max-w-lg mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>In lieu of traditional gifts, we kindly request that you consider making a donation to a cause close to our hearts: the **[Name of Charity/Cause]**. Your contribution will help us celebrate our union by giving back to the community.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Payment Methods --&gt;&lt;div class="space-y-4 pt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- UPI / Digital Payment --&gt;&lt;div class="bg-white p-5 rounded-xl shadow-md border border-amber-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-xl font-semibold mb-3 text-gray-800 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8V6m0 12v-2m-6-2h2m-2-4h2m6-2h2m-2-4h2m-6 4h2m-2 2h2m6-2h2m-2 4h2M5 3a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2H5z" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Instant Payment (UPI)</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-500 mb-2"&gt;Click to copy the UPI ID directly:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center justify-between space-x-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input id="upi-input" type="text" readonly value="shivasagarswati2025@upi" class="flex-grow p-2 text-lg border border-gray-300 rounded-lg bg-gray-50 font-mono focus:outline-none truncate"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="copyToClipboard('upi-input', this)"</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>class="bg-amber-600 hover:bg-amber-700 text-white font-semibold py-2 px-4 rounded-lg shadow-lg transition duration-150 transform hover:scale-105 active:scale-95 text-sm whitespace-nowrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Copy ID</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="upi-copy-status" class="mt-2 text-sm text-green-600 opacity-0 transition-opacity duration-300 h-4"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Bank Transfer --&gt;&lt;div class="bg-white p-5 rounded-xl shadow-md border border-amber-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-xl font-semibold mb-3 text-gray-800 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Bank Transfer Details</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="text-gray-700 text-sm space-y-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;Account Holder:&lt;/strong&gt; Swati S. Kumar&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;Account Number:&lt;/strong&gt; &lt;span id="acct-number"&gt;1234567890&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="copyToClipboard('acct-number', this)" class="text-amber-600 hover:text-amber-800 text-xs ml-2 underline"&gt;Copy&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;IFSC Code:&lt;/strong&gt; IFSCC000123&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;Bank Name:&lt;/strong&gt; Generous Bank&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Footer --&gt;&lt;footer class="text-center p-4 text-sm text-gray-500 bg-gray-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Kindly RSVP by May 1st. | We look forward to celebrating with you!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- JavaScript for Copy Functionality --&gt;&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/**</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* Copies the content of an element to the clipboard and shows a status message.</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* @param {string} elementId - The ID of the input or element containing text to copy.</p>
+<p class="p1"><span class="Apple-converted-space">         </span>* @param {HTMLElement} buttonElement - The button that was clicked.</p>
+<p class="p1"><span class="Apple-converted-space">         </span>*/</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function copyToClipboard(elementId, buttonElement) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const element = document.getElementById(elementId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let textToCopy;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (element.tagName === 'INPUT') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>textToCopy = element.value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>textToCopy = element.textContent;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Fallback for secure copy in iframe/limited environments</p>
+<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Create a temporary textarea to hold the text</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const tempTextArea = document.createElement('textarea');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tempTextArea.value = textToCopy;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.body.appendChild(tempTextArea);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tempTextArea.select();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.execCommand('copy');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.body.removeChild(tempTextArea);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Show success status</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const originalText = buttonElement.textContent;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>buttonElement.textContent = 'Copied!';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>buttonElement.classList.add('bg-green-600', 'hover:bg-green-700');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>buttonElement.classList.remove('bg-amber-600', 'hover:bg-amber-700');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>buttonElement.textContent = originalText;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>buttonElement.classList.add('bg-amber-600', 'hover:bg-amber-700');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>buttonElement.classList.remove('bg-green-600', 'hover:bg-green-700');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}, 1500);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>} catch (err) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>console.error('Could not copy text: ', err);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Note: Using a custom modal/message box is preferred over alert() in a real application.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// For this template, we stick to non-alert alternatives.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
